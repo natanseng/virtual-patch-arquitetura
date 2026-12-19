@@ -1,0 +1,34 @@
+/*
+ * Design tokens do Virtual Patching Simulator.
+ * STATUS: PROVISÓRIO. Os valores abaixo são placeholders neutros até que
+ * /assets/TrendAI_Partners_2026.pptx seja lido e as cores de ppt/theme/theme1.xml
+ * sejam extraídas. Não substituir por cores inventadas: trocar apenas
+ * pelos valores do tema.
+ */
+:root {
+  /* Marca (PENDENTE: extrair do tema) */
+  --brand-primary: #b0b0b0;
+  --brand-accent: #8a8a8a;
+
+  /* Neutros de fundo e superfície (PENDENTE: Partner Dark) */
+  --bg-canvas: #0a0a0a;
+  --bg-surface: #141414;
+  --bg-elevated: #1c1c1c;
+  --border-subtle: #2a2a2a;
+  --text-primary: #f2f2f2;
+  --text-secondary: #9a9a9a;
+
+  /* Semânticas: uso restrito a estado de ataque/defesa */
+  --state-compromised: #e0443a; /* ataque / comprometido (PENDENTE) */
+  --state-detected: #e8a33d;    /* detectado sem bloqueio (PENDENTE) */
+  --state-blocked: #3fb37a;     /* bloqueado (PENDENTE) */
+
+  --radius: 10px;
+  --shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  --font-ui: "Aptos", "Inter", system-ui, sans-serif;
+  --grid-line: rgba(255, 255, 255, 0.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
